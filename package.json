@@ -1,0 +1,8 @@
+{
+  "name": "fixflow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Maintenance work orders powered by your own Claude plan via MCP",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

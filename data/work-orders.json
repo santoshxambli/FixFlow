@@ -1,0 +1,38 @@
+[
+  {
+    "id": "FF-1001",
+    "title": "Kitchen sink leaking under cabinet",
+    "property": "Maple Court · Unit 204",
+    "category": "Plumbing",
+    "priority": "Urgent",
+    "status": "Open",
+    "description": "Water is pooling under the kitchen sink. Please inspect the drain connection and stop the leak.",
+    "requester": "Jamie Lee",
+    "dueDate": "2026-12-01",
+    "createdAt": "2026-11-28T10:49:47.877Z"
+  },
+  {
+    "id": "FF-1002",
+    "title": "Replace hallway light fixture",
+    "property": "Maple Court · Floor 3",
+    "category": "Electrical",
+    "priority": "Normal",
+    "status": "Scheduled",
+    "description": "Hallway fixture flickers intermittently near the east stairwell.",
+    "requester": "Building staff",
+    "dueDate": "2026-12-04",
+    "createdAt": "2026-11-28T10:49:47.882Z"
+  },
+  {
+    "id": "FF-1003",
+    "title": "Heating not reaching bedroom",
+    "property": "Pine House · Unit 12B",
+    "category": "HVAC",
+    "priority": "High",
+    "status": "In progress",
+    "description": "Bedroom radiator stays cool while other rooms are warm.",
+    "requester": "Morgan Patel",
+    "dueDate": "2026-12-02",
+    "createdAt": "2026-11-28T10:49:47.882Z"
+  }
+]
